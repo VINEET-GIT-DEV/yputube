@@ -1,0 +1,5 @@
+{
+  "name": "SpotTube Converter",
+  "description": "Convert Spotify playlists to YouTube playlists",
+  "requestFramePermissions": []
+}
